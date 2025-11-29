@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+<body onload="loadEducatorCourses()">
+
+<div class="container">
+  <h2>Educator Dashboard</h2>
+
+  <h3>Create New Course</h3>
+  <input id="course_title" placeholder="Course Title"><br><br>
+  <textarea id="course_desc" placeholder="Course Description"></textarea><br><br>
+  <button onclick="createCourse()">Create</button>
+
+  <h2>Your Courses</h2>
+  <div id="course_list"></div>
+</div>
+</body>
+</html>
